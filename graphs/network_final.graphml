@@ -1,0 +1,702 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d3" for="edge" attr.name="sentiment" attr.type="string" />
+  <key id="d2" for="node" attr.name="betweenness" attr.type="double" />
+  <key id="d1" for="node" attr.name="in_degree" attr.type="double" />
+  <key id="d0" for="node" attr.name="degree" attr.type="double" />
+  <graph edgedefault="directed">
+    <node id="Mudjibur_Rohman">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="jokowi">
+      <data key="d0">0.03614457831325302</data>
+      <data key="d1">0.03614457831325302</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="psi_id">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="WagimanDeep212_">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="provjateng">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="Jateng_Twit">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.00014692918013517486</data>
+    </node>
+    <node id="patinewscom">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="yaniarsim">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="KPK_RI">
+      <data key="d0">0.13253012048192772</data>
+      <data key="d1">0.13253012048192772</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="ch_chotimah2">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="DoankWarto">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="fufu__fafa">
+      <data key="d0">0.03614457831325302</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="narkosun">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="sumur_resapan">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="flnnch">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="BigAlphaID">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="ovo_id">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="pambudiPati">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="gimbot75">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="PemkabPati_">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="Wahiedz">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="KRathalos97">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="Fayalet">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="OffiziellNed">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="AntoniusCDN">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="UmarHasibuan__">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="grok">
+      <data key="d0">0.21686746987951808</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="ardjasa_solo">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="FashionIin">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="DedynurPalakka">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="Satritadi">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="DianSandiU">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="muannas_alaidid">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="TheBrondz">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="mohmahfudmd">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="Uki23">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="G0LIATH87">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="DokterTifa">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="RajaJuliAntoni">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="tham878">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="SianiparRismon">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="Didikjzie">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="kumparan">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="officialinews_">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="Heraloebss">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="susno2g">
+      <data key="d0">0.07228915662650603</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="kemendagri">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="tribunnews">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="kompascom">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.024096385542168676</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="KejaksaanRI">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="MurtadhaOne1">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="hardjo_pawiro">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="detikcom">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="detikjatengcom">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="msaid_didu">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="prabowo">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.024096385542168676</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="Gerindra">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="NurRohi03920969">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="BANGSAygSUJUD">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="dhemit_is_back">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="Metro_TV">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="humasjateng">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="ganjarpranowo">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="bpbl_ambon">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="swtrenggono">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.024096385542168676</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="sudewoofficial">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.024096385542168676</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="DJPB_SITUBONDO">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="kkpgoid">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="saktitrenggono">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="meledaaaaak">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="ahlipsikis">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.024096385542168676</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="aitneserk">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="cuydigital">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="ifanismail">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="ultras_antifaa">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="Syahruzy44356">
+      <data key="d0">0.024096385542168676</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="reporterj4il">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="kangjaill">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="jimans_">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="ScariestProject">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="TribunJualBeli">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="tribunjualbeli">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="lestar_l">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.0</data>
+      <data key="d2">0.0</data>
+    </node>
+    <node id="indepenSumatera">
+      <data key="d0">0.012048192771084338</data>
+      <data key="d1">0.012048192771084338</data>
+      <data key="d2">0.0</data>
+    </node>
+    <edge source="Mudjibur_Rohman" target="jokowi">
+      <data key="d3">Negative</data>
+      <data key="d4">0.7588833570480347</data>
+    </edge>
+    <edge source="Mudjibur_Rohman" target="psi_id">
+      <data key="d3">Negative</data>
+      <data key="d4">0.7588833570480347</data>
+    </edge>
+    <edge source="WagimanDeep212_" target="provjateng">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9957484602928162</data>
+    </edge>
+    <edge source="WagimanDeep212_" target="KPK_RI">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9996287822723389</data>
+    </edge>
+    <edge source="Jateng_Twit" target="patinewscom">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9995781779289246</data>
+    </edge>
+    <edge source="yaniarsim" target="KPK_RI">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9695871472358704</data>
+    </edge>
+    <edge source="yaniarsim" target="PemkabPati_">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9983577132225037</data>
+    </edge>
+    <edge source="ch_chotimah2" target="jokowi">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9997518658638</data>
+    </edge>
+    <edge source="DoankWarto" target="KPK_RI">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.999516487121582</data>
+    </edge>
+    <edge source="fufu__fafa" target="narkosun">
+      <data key="d3">Positive</data>
+      <data key="d4">0.9990259408950806</data>
+    </edge>
+    <edge source="fufu__fafa" target="jokowi">
+      <data key="d3">Positive</data>
+      <data key="d4">0.9990259408950806</data>
+    </edge>
+    <edge source="fufu__fafa" target="ch_chotimah2">
+      <data key="d3">Positive</data>
+      <data key="d4">0.9990259408950806</data>
+    </edge>
+    <edge source="sumur_resapan" target="flnnch">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9994710087776184</data>
+    </edge>
+    <edge source="BigAlphaID" target="ovo_id">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9979144930839539</data>
+    </edge>
+    <edge source="pambudiPati" target="KPK_RI">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9995754361152649</data>
+    </edge>
+    <edge source="gimbot75" target="KPK_RI">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.999593198299408</data>
+    </edge>
+    <edge source="Wahiedz" target="Jateng_Twit">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9992486834526062</data>
+    </edge>
+    <edge source="KRathalos97" target="Fayalet">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9998737573623657</data>
+    </edge>
+    <edge source="OffiziellNed" target="KPK_RI">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9994584918022156</data>
+    </edge>
+    <edge source="AntoniusCDN" target="KPK_RI">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9996539354324341</data>
+    </edge>
+    <edge source="UmarHasibuan__" target="KPK_RI">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9996151924133301</data>
+    </edge>
+    <edge source="grok" target="ardjasa_solo">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="FashionIin">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="DedynurPalakka">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="Satritadi">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="DianSandiU">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="muannas_alaidid">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="TheBrondz">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="mohmahfudmd">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="Uki23">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="G0LIATH87">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="DokterTifa">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="RajaJuliAntoni">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="tham878">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="SianiparRismon">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9997168183326721</data>
+    </edge>
+    <edge source="grok" target="hardjo_pawiro">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9996951818466187</data>
+    </edge>
+    <edge source="grok" target="Gerindra">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.999702513217926</data>
+    </edge>
+    <edge source="grok" target="kompascom">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.999702513217926</data>
+    </edge>
+    <edge source="grok" target="NurRohi03920969">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.999702513217926</data>
+    </edge>
+    <edge source="Didikjzie" target="kumparan">
+      <data key="d3">Negative</data>
+      <data key="d4">0.999556839466095</data>
+    </edge>
+    <edge source="officialinews_" target="Heraloebss">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9996602535247803</data>
+    </edge>
+    <edge source="susno2g" target="kemendagri">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9981042146682739</data>
+    </edge>
+    <edge source="susno2g" target="tribunnews">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9981042146682739</data>
+    </edge>
+    <edge source="susno2g" target="kompascom">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9981042146682739</data>
+    </edge>
+    <edge source="susno2g" target="KPK_RI">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9981042146682739</data>
+    </edge>
+    <edge source="susno2g" target="KejaksaanRI">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9981042146682739</data>
+    </edge>
+    <edge source="susno2g" target="MurtadhaOne1">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9981042146682739</data>
+    </edge>
+    <edge source="detikcom" target="detikjatengcom">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9995848536491394</data>
+    </edge>
+    <edge source="msaid_didu" target="prabowo">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9982545971870422</data>
+    </edge>
+    <edge source="msaid_didu" target="KPK_RI">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9982545971870422</data>
+    </edge>
+    <edge source="BANGSAygSUJUD" target="prabowo">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9991207718849182</data>
+    </edge>
+    <edge source="BANGSAygSUJUD" target="KPK_RI">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9991207718849182</data>
+    </edge>
+    <edge source="dhemit_is_back" target="Metro_TV">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9648813605308533</data>
+    </edge>
+    <edge source="humasjateng" target="ganjarpranowo">
+      <data key="d3">Positive</data>
+      <data key="d4">0.960700273513794</data>
+    </edge>
+    <edge source="bpbl_ambon" target="swtrenggono">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9979690909385681</data>
+    </edge>
+    <edge source="bpbl_ambon" target="sudewoofficial">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9979690909385681</data>
+    </edge>
+    <edge source="DJPB_SITUBONDO" target="swtrenggono">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9979690909385681</data>
+    </edge>
+    <edge source="DJPB_SITUBONDO" target="sudewoofficial">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9979690909385681</data>
+    </edge>
+    <edge source="kkpgoid" target="saktitrenggono">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9989598989486694</data>
+    </edge>
+    <edge source="meledaaaaak" target="ahlipsikis">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9998593330383301</data>
+    </edge>
+    <edge source="meledaaaaak" target="aitneserk">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9998593330383301</data>
+    </edge>
+    <edge source="cuydigital" target="ahlipsikis">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.813414990901947</data>
+    </edge>
+    <edge source="ifanismail" target="ultras_antifaa">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9926498532295227</data>
+    </edge>
+    <edge source="Syahruzy44356" target="reporterj4il">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9996813535690308</data>
+    </edge>
+    <edge source="Syahruzy44356" target="kangjaill">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9996813535690308</data>
+    </edge>
+    <edge source="jimans_" target="ScariestProject">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9996334314346313</data>
+    </edge>
+    <edge source="TribunJualBeli" target="tribunjualbeli">
+      <data key="d3">Neutral</data>
+      <data key="d4">0.9996163845062256</data>
+    </edge>
+    <edge source="lestar_l" target="indepenSumatera">
+      <data key="d3">Negative</data>
+      <data key="d4">0.9981241822242737</data>
+    </edge>
+  </graph>
+</graphml>
